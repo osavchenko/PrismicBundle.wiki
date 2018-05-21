@@ -8,7 +8,7 @@ To check how bundle works or define base structure of your project you can use f
 namespace AppBundle\Controller;
 
 use Prismic;
-use Prismic\Bundle\PrismicBundle\Helper\PrismicContext;
+use Osavchenko\PrismicBundle\Helper\PrismicContext;
 use Sensio\Bundle\FrameworkExtraBundle\Configuration\Route;
 use Symfony\Bundle\FrameworkBundle\Controller\Controller;
 use Symfony\Component\HttpFoundation\Request;
@@ -254,3 +254,5 @@ class DefaultController extends Controller
     </ul>
 {% endif %}
 ```
+
+_Notice_: the code above will work out of the box on symfony2 and symfony3. and you need some small work to adapt it for symfony4.
